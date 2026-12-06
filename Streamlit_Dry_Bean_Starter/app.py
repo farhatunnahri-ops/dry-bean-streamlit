@@ -32,11 +32,13 @@ FEATURES = [
 ]
 TARGET = "Class"
 RANDOM_STATE = 42
+# Lokasi folder ditentukan dari posisi file app.py.
+BASE_DIR = Path(__file__).resolve().parent
 DATA_PATHS = [
-    Path("data/Dry_Bean_Dataset.xlsx"),
-    Path("data/Dry_Bean_Dataset.csv"),
-    Path("Dry_Bean_Dataset.xlsx"),
-    Path("Dry_Bean_Dataset.csv"),
+    BASE_DIR / "data" / "Dry_Bean_Dataset.xlsx",
+    BASE_DIR / "data" / "Dry_Bean_Dataset.csv",
+    BASE_DIR / "Dry_Bean_Dataset.xlsx",
+    BASE_DIR / "Dry_Bean_Dataset.csv",
 ]
 
 st.markdown("""
