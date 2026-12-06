@@ -273,7 +273,7 @@ with tab_train:
         "Dataset pelatihan sudah disediakan oleh aplikasi. Tekan tombol di bawah "
         "untuk membandingkan enam algoritma menggunakan stratified cross-validation."
     )
-    cv_folds = st.selectbox("Jumlah fold cross-validation", [3, 5], index=1)
+    cv_folds = st.selectbox("Jumlah fold cross-validation", [3, 5, 10], index=1)
     if st.button("🚀 Jalankan evaluasi enam algoritma", type="primary"):
         try:
             with st.spinner("Evaluasi model sedang berjalan. Proses ini mungkin membutuhkan waktu..."):
