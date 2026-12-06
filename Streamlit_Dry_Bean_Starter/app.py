@@ -41,6 +41,13 @@ DATA_PATHS = [
     BASE_DIR / "Dry_Bean_Dataset.csv",
 ]
 
+# DEBUG: Memeriksa lokasi dataset
+st.write("Lokasi app.py:", str(BASE_DIR))
+st.write("Pemeriksaan file dataset:")
+
+for path in DATA_PATHS:
+    st.write(str(path), "✅ DITEMUKAN" if path.exists() else "❌ TIDAK DITEMUKAN")
+
 st.markdown("""
 <style>
 .block-container {padding-top: 1.8rem; padding-bottom: 3rem; max-width: 1450px;}
