@@ -65,7 +65,6 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 
-@st.cache_data
 def load_dataset():
     for path in DATA_PATHS:
         if path.exists():
@@ -73,7 +72,9 @@ def load_dataset():
                 df = pd.read_csv(path)
             else:
                 df = pd.read_excel(path)
+
             return df, str(path)
+
     return None, None
 
 
